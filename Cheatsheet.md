@@ -10,6 +10,7 @@
 General
 
 - `.` repeat
+- `{0-9} {command}` repeat command n times
 
 Editing
 
@@ -48,7 +49,6 @@ Command Line
 
 ## Modes
 
-- `{0-9} {command}` repeat command n times
 - `R` replace mode
 - `v` visual character mode
 - `V` visual paragraph mode
@@ -75,6 +75,7 @@ Command Line
 - `<ctl> d` duplicate line
 - `<cmd> e` recent files
 - `<cmd> b` go to declaration
+- `<shft> <ctrl> j` join lines
 
 Params:
 
