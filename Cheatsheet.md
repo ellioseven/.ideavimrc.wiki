@@ -67,6 +67,10 @@ Command Line
 - `:write !{cmd}` use buffer as input for command
 - `:[range]!{cmd}` use range as input for command
 
+## Macro
+
+- `q{char} [changes] @{char}` record and replay changes
+
 ## WebStorm
 
 - `<f1>` view documentation
