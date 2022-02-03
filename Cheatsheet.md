@@ -11,6 +11,9 @@ General
 
 - `.` repeat
 - `{0-9} {command}` repeat command n times
+- [movement](https://github.com/ibhagwan/vim-cheatsheet#navigation)
+- [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
+- [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
 
 Editing
 
@@ -31,6 +34,8 @@ Editing
 
 Window Management
 
+- [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
+- [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
 - `zz` set buffer middle to line
 
 Jumping
@@ -49,6 +54,8 @@ Command Line
 
 ## Modes
 
+- [insert](https://github.com/ibhagwan/vim-cheatsheet#insert-mode)
+- [visual](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
 - `R` replace mode
 - `v` visual character mode
 - `V` visual paragraph mode
@@ -76,7 +83,4 @@ Command Line
 - `<cmd> e` recent files
 - `<cmd> b` go to declaration
 - `<shft> <ctrl> j` join lines
-
-Params:
-
 - `<cmd> p` show param signature in function
