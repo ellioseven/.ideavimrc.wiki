@@ -1,24 +1,30 @@
+## Help
+
+- [Finding Action IDs](https://github.com/JetBrains/ideavim#finding-action-ids)
+- [Executing Actions](https://github.com/JetBrains/ideavim#executing-actions)
+- [Supported Commands](https://github.com/JetBrains/ideavim/blob/master/src/main/java/com/maddyhome/idea/vim/package-info.java)
+- [Set Commands](https://github.com/JetBrains/ideavim/wiki/%22set%22-commands)
+
 ## Vim
+
+General
+
+- `.` repeat
 
 Editing
 
-- `x .` delete char, repeat
-- `dd .` delete line, repeat
+- `dd` delete line, repeat
+- `dd` delete line, repeat
 - `>` indent right
 - `<` indent left
-- `>G .` indent block, repeat
-- `A; j.` append eol semicolun, repeat
 - `A` insert at end of line
 - `viw` visually select a word
-- `viw c` visually select a word and change
 - `o` go to other end of selected word
-- `cw` delete word
-- `ciw` delete word and insert
 - `daw` delete word
 - `dap` delete paragraph
-- `x` delete character
 - `dw` delete word forward
 - `db` delete word back
+- `x` delete character
 - `[i] <C-w>` delete back one work
 - `[i] <C-u>` delete back to line start
 
@@ -31,26 +37,14 @@ Jumping
 - `*` jump between chars under cursor
 - `f{char}` jump to next char
 - `F{char}` jump to previous char
-- `;` repeat previous jump to char froward
+- `;` repeat previous jump to char forward
 - `,` repeat previous jump to char back
-
-Recording
-
-- `qx{changes}q` record changes
-- `@x` perform recording
 
 Command Line
 
 - `[c] <C-w>` delete back one word
 - `[c] <C-u>` delete back to line start
 - `[c] %` all lines in buffer
-
-Ranges
-
-- `[c] :'<,'>normal .` repeat action across range
-- `[c] normal` run keymap
-- `[c] :%normal A;` insert eol semin-colon to each line in buffer
-- `[c] :'<,'>normal i//` add comment to each line in range
 
 ## Modes
 
@@ -60,10 +54,11 @@ Ranges
 - `V` visual paragraph mode
 - `<C-v>` visual block mode
 
+## Commands: Various
+
 - `:read !{cmd}` print command output to buffer
 - `:write !{cmd}` use buffer as input for command
 - `:[range]!{cmd}` use range as input for command
-- `q:` command-line window
 
 ## WebStorm
 
