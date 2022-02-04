@@ -73,7 +73,8 @@ Command Line
 
 ## WebStorm
 
-- `<leader>rf` refactor quick-list
+- `<leader>rf` show refactor quick-list
+- `<leader>ca` show code actions
 - `<leader>tc` close tool windows
 - `<leader>{0-9}` go to tab
 
