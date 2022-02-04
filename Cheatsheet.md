@@ -100,3 +100,9 @@ Diagnostics:
 - `<leader>]d` next diagnostic
 - `<leader>[d` previous diagnostic
 - `<leader>di` show diagnostics
+
+Built-ins:
+
+- `<leader>sw` switcher
+- `<leader>lo` locations
+
