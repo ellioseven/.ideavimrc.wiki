@@ -75,6 +75,7 @@ Command Line
 
 - `<leader>rf` refactor quick-list
 - `<leader>tc` close tool windows
+- `<leader>{0-9}` go to tab
 
 Built-ins:
 
