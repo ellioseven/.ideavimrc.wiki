@@ -80,6 +80,10 @@ Command Line
 - `<leader>cr` reload config
 - `<leader>{0-9}` go to tab
 - `<leader>wh` close tool windows
+- `<a-up>` expand selection
+- `<a-down>` reduce selection
+- `<a-s-up>` move selection up
+- `<a-s-down>` move selection down
 
 Intellisense:
 
@@ -96,16 +100,3 @@ Diagnostics:
 - `<leader>]d` next diagnostic
 - `<leader>[d` previous diagnostic
 - `<leader>di` show diagnostics
-
-Built-ins:
-
-- `<a-up>` expand selection
-- `<a-down>` reduce selection
-- `<a-s-up>` move selection up
-- `<a-s-down>` move selection down
-- `<ctrl> g` select next same word
-- `<ctl> d` duplicate line
-- `<cmd> e` recent files
-- `<cmd> b` go to declaration
-- `<shft> <ctrl> j` join lines
-- `<cmd> p` show param signature in function
