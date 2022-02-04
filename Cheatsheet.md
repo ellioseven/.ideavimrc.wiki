@@ -83,8 +83,8 @@ Command Line
 - `<leader>ca` show code actions
 - `<leader>dc` show documentation
 - `<leader>tc` close tool windows
-- `<leader>]d` next error
-- `<leader>[d` previous error
+- `<leader>]d` next diagnostic
+- `<leader>[d` previous diagnostic
 - `<leader>di` show diagnostics
 - `<leader>pi` preview implementation
 - `<leader>pt` preview type
