@@ -58,7 +58,7 @@ Command Line
 - `[c] <C-u>` delete back to line start
 - `[c] %` all lines in buffer
 
-## Modes
+Modes:
 
 - [insert](https://github.com/ibhagwan/vim-cheatsheet#insert-mode)
 - [visual](https://github.com/ibhagwan/vim-cheatsheet#visual-mode)
@@ -67,22 +67,22 @@ Command Line
 - `V` visual paragraph mode
 - `<C-v>` visual block mode
 
-Insert Mode
+Modes: Insert:
 
 - `[i] <C-w>` delete back one work
 - `[i] <C-u>` delete back to line start
 
-## Commands: Various
+Commands:
 
 - `:read !{cmd}` print command output to buffer
 - `:write !{cmd}` use buffer as input for command
 - `:[range]!{cmd}` use range as input for command
 
-## Macro
+Macro:
 
 - `q{char} [changes] @{char}` record and replay changes
 
-## WebStorm
+WebStorm:
 
 - `<leader>cr` reload config
 - `<leader>{0-9}` go to tab
