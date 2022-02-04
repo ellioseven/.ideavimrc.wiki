@@ -78,26 +78,27 @@ Command Line
 ## WebStorm
 
 - `<leader>cr` reload config
+- `<leader>{0-9}` go to tab
+- `<leader>wh` close tool windows
+
+Intellisense:
+
 - `<leader>gd` go to declaration / usages
 - `<leader>rf` show refactor quick-list
 - `<leader>ca` show code actions
 - `<leader>dc` show documentation
-- `<leader>tc` close tool windows
-- `<leader>]d` next diagnostic
-- `<leader>[d` previous diagnostic
-- `<leader>di` show diagnostics
 - `<leader>pi` preview implementation
 - `<leader>pt` preview type
 - `<leader>pp` preview params
-- `<leader>{0-9}` go to tab
+
+Diagnostics:
+
+- `<leader>]d` next diagnostic
+- `<leader>[d` previous diagnostic
+- `<leader>di` show diagnostics
 
 Built-ins:
 
-- `<f1>` view documentation
-- `<f2>` jump to problem
-- `<alt> <cr>` action menu
-- `<ctl> t` refactor menu
-- `<cmd> <opt> l` reformat
 - `<opt> <up>` expand selection
 - `<opt> <down>` reduce selection
 - `<cmd> <shift> <up>` move selection up
