@@ -84,6 +84,7 @@ Macro:
 
 WebStorm:
 
+- `/` find
 - `<leader>cr` reload config
 - `<leader>{0-9}` go to tab
 - `<leader>wh` close tool windows
