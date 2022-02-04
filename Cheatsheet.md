@@ -44,8 +44,8 @@ Window Management:
 - [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
 - [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
 - `zz` set buffer middle to line
-- `gt` next buffer/tab
-- `gT` previous buffer/tab
+- `{num}gt` next buffer/tab
+- `{num}gT` previous buffer/tab
 
 Jumping:
 
