@@ -114,3 +114,6 @@ WebStorm / Built-ins:
 - `<leader>sw` switcher
 - `<leader>lo` locations
 
+## Tips
+
+- Always bind to n/vim native/ecosystem when possible
