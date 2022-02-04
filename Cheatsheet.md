@@ -21,6 +21,8 @@ Movement:
 - `[{` previous open brace
 - `[m` move method up
 - `]m` move method down
+- `<s-j>` fast scroll down
+- `<s-k>` fast down up
 
 Editing:
 
