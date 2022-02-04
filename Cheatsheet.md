@@ -74,6 +74,7 @@ Command Line
 ## WebStorm
 
 - `<leader>rf` refactor quick-list
+- `<leader>tc` close tool windows
 
 Built-ins:
 
