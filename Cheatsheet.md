@@ -85,6 +85,7 @@ Command Line
 - `<leader>tc` close tool windows
 - `<leader>]d` next error
 - `<leader>[d` previous error
+- `<leader>di` show diagnostics
 - `<leader>pi` preview implementation
 - `<leader>pt` preview type
 - `<leader>pp` preview params
