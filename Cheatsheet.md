@@ -18,7 +18,6 @@ General
 Editing
 
 - `dd` delete line, repeat
-- `dd` delete line, repeat
 - `>` indent right
 - `<` indent left
 - `A` insert at end of line
