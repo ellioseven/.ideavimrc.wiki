@@ -77,6 +77,7 @@ Command Line
 - `<leader>ca` show code actions
 - `<leader>dc` show documentation
 - `<leader>tc` close tool windows
+- `<leader>pr` preview implementation
 - `<leader>{0-9}` go to tab
 
 Built-ins:
