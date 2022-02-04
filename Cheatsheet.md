@@ -80,6 +80,8 @@ Command Line
 - `<leader>dc` show documentation
 - `<leader>tc` close tool windows
 - `<leader>pi` preview implementation
+- `<leader>pt` preview type
+- `<leader>pp` preview params
 - `<leader>{0-9}` go to tab
 
 Built-ins:
