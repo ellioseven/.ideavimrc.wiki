@@ -75,6 +75,7 @@ Command Line
 
 - `<leader>rf` show refactor quick-list
 - `<leader>ca` show code actions
+- `<leader>dc` show documentation
 - `<leader>tc` close tool windows
 - `<leader>{0-9}` go to tab
 
