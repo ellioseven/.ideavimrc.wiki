@@ -19,6 +19,8 @@ Movement
 - [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
 - `]}` next close brace
 - `[{` previous open brace
+- `[m` move method up
+- `]m` move method down
 
 Editing
 
@@ -34,8 +36,6 @@ Editing
 - `db` delete word back
 - `x` delete character
 - `<leader>o` insert line top and bottom
-- `[i] <C-w>` delete back one work
-- `[i] <C-u>` delete back to line start
 
 Window Management
 
@@ -67,6 +67,11 @@ Command Line
 - `V` visual paragraph mode
 - `<C-v>` visual block mode
 
+Insert Mode
+
+- `[i] <C-w>` delete back one work
+- `[i] <C-u>` delete back to line start
+
 ## Commands: Various
 
 - `:read !{cmd}` print command output to buffer
@@ -82,10 +87,6 @@ Command Line
 - `<leader>cr` reload config
 - `<leader>{0-9}` go to tab
 - `<leader>wh` close tool windows
-- `<a-up>` expand selection
-- `<a-down>` reduce selection
-- `<a-s-up>` move selection up
-- `<a-s-down>` move selection down
 
 Intellisense:
 
