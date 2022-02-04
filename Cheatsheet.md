@@ -17,7 +17,8 @@ General
 Movement
 
 - [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
-- `<leader>o` insert line top and bottom
+- `]}` next close brace
+- `[{` previous open brace
 
 Editing
 
@@ -32,6 +33,7 @@ Editing
 - `dw` delete word forward
 - `db` delete word back
 - `x` delete character
+- `<leader>o` insert line top and bottom
 - `[i] <C-w>` delete back one work
 - `[i] <C-u>` delete back to line start
 
