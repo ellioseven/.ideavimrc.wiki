@@ -7,14 +7,14 @@
 
 ## Vim
 
-General
+General:
 
 - `.` repeat
 - `{0-9} {command}` repeat command n times
 - [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
 - [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
 
-Movement
+Movement:
 
 - [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
 - `]}` next close brace
@@ -22,7 +22,7 @@ Movement
 - `[m` move method up
 - `]m` move method down
 
-Editing
+Editing:
 
 - `dd` delete line, repeat
 - `>` indent right
@@ -37,13 +37,13 @@ Editing
 - `x` delete character
 - `<leader>o` insert line top and bottom
 
-Window Management
+Window Management:
 
 - [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
 - [tabs](https://github.com/ibhagwan/vim-cheatsheet#tabs)
 - `zz` set buffer middle to line
 
-Jumping
+Jumping:
 
 - `*` jump between chars under cursor
 - `f{char}` jump to next char
@@ -51,12 +51,6 @@ Jumping
 - `;` repeat previous jump to char forward
 - `,` repeat previous jump to char back
 - `<C-I> <C-O>` cycle forward/back between known locations
-
-Command Line
-
-- `[c] <C-w>` delete back one word
-- `[c] <C-u>` delete back to line start
-- `[c] %` all lines in buffer
 
 Modes:
 
@@ -67,10 +61,16 @@ Modes:
 - `V` visual paragraph mode
 - `<C-v>` visual block mode
 
-Modes: Insert:
+Modes / Insert:
 
 - `[i] <C-w>` delete back one work
 - `[i] <C-u>` delete back to line start
+
+Modes: / Command Line:
+
+- `[c] <C-w>` delete back one word
+- `[c] <C-u>` delete back to line start
+- `[c] %` all lines in buffer
 
 Commands:
 
@@ -88,7 +88,7 @@ WebStorm:
 - `<leader>{0-9}` go to tab
 - `<leader>wh` close tool windows
 
-Intellisense:
+WebStorm / Intellisense:
 
 - `<leader>gd` go to declaration / usages
 - `<leader>rf` show refactor quick-list
@@ -98,13 +98,13 @@ Intellisense:
 - `<leader>pt` preview type
 - `<leader>pp` preview params
 
-Diagnostics:
+WebStorm / Diagnostics:
 
 - `<leader>]d` next diagnostic
 - `<leader>[d` previous diagnostic
 - `<leader>di` show diagnostics
 
-Built-ins:
+WebStorm / Built-ins:
 
 - `<leader>sw` switcher
 - `<leader>lo` locations
