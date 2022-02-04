@@ -11,9 +11,13 @@ General
 
 - `.` repeat
 - `{0-9} {command}` repeat command n times
-- [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
 - [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
 - [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
+
+Movement
+
+- [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
+- `<leader>o` insert line top and bottom
 
 Editing
 
