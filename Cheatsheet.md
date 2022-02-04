@@ -73,7 +73,7 @@ Command Line
 
 ## WebStorm
 
-- `<header>cr` reload config
+- `<leader>cr` reload config
 - `<leader>gd` go to declaration
 - `<leader>rf` show refactor quick-list
 - `<leader>ca` show code actions
