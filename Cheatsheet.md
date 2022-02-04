@@ -99,10 +99,10 @@ Diagnostics:
 
 Built-ins:
 
-- `<opt> <up>` expand selection
-- `<opt> <down>` reduce selection
-- `<cmd> <shift> <up>` move selection up
-- `<cmd> <shift> <down>` move selection down
+- `<a-up>` expand selection
+- `<a-down>` reduce selection
+- `<a-s-up>` move selection up
+- `<a-s-down>` move selection down
 - `<ctrl> g` select next same word
 - `<ctl> d` duplicate line
 - `<cmd> e` recent files
