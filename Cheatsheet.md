@@ -73,6 +73,10 @@ Command Line
 
 ## WebStorm
 
+- `<leader>rf` refactor quick-list
+
+Built-ins:
+
 - `<f1>` view documentation
 - `<f2>` jump to problem
 - `<alt> <cr>` action menu
