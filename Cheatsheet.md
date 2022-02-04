@@ -44,6 +44,7 @@ Jumping
 - `F{char}` jump to previous char
 - `;` repeat previous jump to char forward
 - `,` repeat previous jump to char back
+- `<C-I> <C-O>` cycle forward/back between known locations
 
 Command Line
 
