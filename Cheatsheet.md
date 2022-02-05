@@ -119,6 +119,7 @@ WebStorm / Git:
 - `<leader>glc` local changes
 - `<leader>gbr` branches
 - `<leader>gpl` pull
+- `<leader>gcp` compare
 
 ## Tips
 
