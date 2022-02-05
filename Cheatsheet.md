@@ -117,6 +117,8 @@ WebStorm / Built-ins:
 WebStorm / Git:
 
 - `<leader>glc` local changes
+- `<leader>gbr` branches
+- `<leader>gpl` pull
 
 ## Tips
 
