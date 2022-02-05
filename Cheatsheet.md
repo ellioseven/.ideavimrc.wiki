@@ -120,6 +120,7 @@ WebStorm / Git:
 - `<leader>gbr` branches
 - `<leader>gpl` pull
 - `<leader>gcp` compare
+- `<leader>gre` revisions
 
 ## Tips
 
