@@ -114,6 +114,10 @@ WebStorm / Built-ins:
 - `<leader>sw` switcher
 - `<leader>lo` locations
 
+WebStorm / Git:
+
+- `<leader>glc` local changes
+
 ## Tips
 
 - Always bind to n/vim native/ecosystem when possible
