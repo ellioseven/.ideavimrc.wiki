@@ -23,6 +23,10 @@ Movement:
 - `]m` move method down
 - `<s-j>` fast scroll down
 - `<s-k>` fast down up
+- `w` start of next word
+- `b` start of current/previous word
+- `e` end of current/next word
+- `ge` end of previous word
 
 Editing:
 
@@ -30,8 +34,6 @@ Editing:
 - `>` indent right
 - `<` indent left
 - `A` insert at end of line
-- `viw` visually select a word
-- `o` go to other end of selected word
 - `daw` delete word
 - `dap` delete paragraph
 - `dw` delete word forward
@@ -45,6 +47,8 @@ Selection:
 
 - `<a-up>` increase selection
 - `<a-down>` decrease selection
+- `viw` visually select a word
+- `o` go to other end of selected word
 
 Window Management:
 
