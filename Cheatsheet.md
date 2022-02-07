@@ -23,10 +23,10 @@ Movement:
 - `]m` move method down
 - `<s-j>` fast scroll down
 - `<s-k>` fast down up
-- `w` start of next word
-- `b` start of current/previous word
-- `e` end of current/next word
-- `ge` end of previous word
+- `w` start of next word (use <s> for WORD mode)
+- `b` start of current/previous word (use <s> for WORD mode)
+- `e` end of current/next word (use <s> for WORD mode)
+- `ge` end of previous word (use <s> for WORD mode)
 
 Editing:
 
