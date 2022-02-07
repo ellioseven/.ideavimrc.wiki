@@ -51,6 +51,11 @@ Selection:
 - `viw` visually select a word
 - `o` go to other end of selected word
 
+Selection / Text Objects:
+
+- `va{char}` select text object, inc. outside
+- `va{char}` select inside text object
+
 Window Management:
 
 - [files & windows](https://github.com/ibhagwan/vim-cheatsheet#files-and-windows)
