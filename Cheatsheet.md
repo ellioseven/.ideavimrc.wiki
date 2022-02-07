@@ -133,6 +133,7 @@ WebStorm / Git:
 - `<leader>gpr` pull requests
 - `<leader>ghs` selection history
 - `<leader>ghf` file history
+- `<leader>gmn` git menu
 
 ## Tips
 
