@@ -118,6 +118,7 @@ WebStorm / Diagnostics:
 WebStorm / Built-ins:
 
 - `/` find
+- `<leader>rn` run
 - `<leader>te` terminal
 - `<leader>sw` switcher
 - `<leader>lo` locations
