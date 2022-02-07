@@ -11,7 +11,6 @@ General:
 
 - `.` repeat
 - `{0-9} {command}` repeat command n times
-- [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
 - [folding](https://github.com/ibhagwan/vim-cheatsheet#folding)
 
 Movement:
@@ -30,6 +29,7 @@ Movement:
 
 Editing:
 
+- [editing](https://github.com/ibhagwan/vim-cheatsheet#editing)
 - `dd` delete line, repeat
 - `>` indent right
 - `<` indent left
