@@ -37,7 +37,14 @@ Editing:
 - `dw` delete word forward
 - `db` delete word back
 - `x` delete character
+- `<a-s-up>` move statement/selection up
+- `<a-s-down>` move statement/selection down
 - `<leader>o` insert line top and bottom
+
+Selection:
+
+- `<a-up>` increase selection
+- `<a-down>` decrease selection
 
 Window Management:
 
@@ -88,7 +95,6 @@ Macro:
 
 WebStorm:
 
-- `/` find
 - `<leader>cr` reload config
 - `<leader>{0-9}` go to tab
 - `<leader>wh` close tool windows
@@ -111,6 +117,8 @@ WebStorm / Diagnostics:
 
 WebStorm / Built-ins:
 
+- `/` find
+- `<leader>te` terminal
 - `<leader>sw` switcher
 - `<leader>lo` locations
 
