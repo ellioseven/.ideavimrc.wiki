@@ -130,6 +130,8 @@ WebStorm / Git:
 - `<leader>gcp` compare
 - `<leader>gre` revisions
 - `<leader>gpr` pull requests
+- `<leader>ghs` selection history
+- `<leader>ghf` file history
 
 ## Tips
 
