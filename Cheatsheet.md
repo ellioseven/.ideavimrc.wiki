@@ -121,6 +121,7 @@ WebStorm / Git:
 - `<leader>gpl` pull
 - `<leader>gcp` compare
 - `<leader>gre` revisions
+- `<leader>gpr` pull requests
 
 ## Tips
 
