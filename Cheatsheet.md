@@ -38,6 +38,7 @@ Editing:
 - `dap` delete paragraph
 - `dw` delete word forward
 - `db` delete word back
+- `D` delete from cursor to EOL
 - `x` delete character
 - `<a-s-up>` move statement/selection up
 - `<a-s-down>` move statement/selection down
