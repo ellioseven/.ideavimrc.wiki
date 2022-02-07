@@ -123,6 +123,8 @@ WebStorm / Diagnostics:
 WebStorm / Built-ins:
 
 - `/` find
+  - `<cr>` next
+  - `<cr-s>` previous
 - `<leader>rn` run
 - `<leader>te` terminal
 - `<leader>sw` switcher
