@@ -46,6 +46,7 @@ Editing:
 - `db` delete word back
 - `D` delete from cursor to EOL
 - `x` delete character
+- `yi{char}` yank inside
 - `di{char}` change inside
 - `ci{char}` change inside
 - `<a-s-up>` move line/selection up
