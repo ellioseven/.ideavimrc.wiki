@@ -46,12 +46,15 @@ Editing:
 - `db` delete word back
 - `D` delete from cursor to EOL
 - `x` delete character
-- `yi{char}` yank inside
-- `di{char}` change inside
-- `ci{char}` change inside
 - `<a-s-up>` move line/selection up
 - `<a-s-down>` move line/selection down
 - `<leader>o` insert line top and bottom
+
+Editing / Text Objects:
+
+- `yi{char}` yank inside
+- `di{char}` change inside
+- `ci{char}` change inside
 
 Selection:
 
@@ -64,8 +67,9 @@ Selection / Text Objects:
 
 - `va{char}` select text object, inc. outside
 - `vi{char}` select inside text object
-- tip: You can repeat text object / movement commands (eg: h, j, k, l, etc.) to expand/contract selection
+- tip: repeat text object/movement commands to expand/contract selection
   - eg: `va{ a{`
+  - eg: `va{ b e`
 
 Window Management:
 
