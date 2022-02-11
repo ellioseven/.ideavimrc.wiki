@@ -22,6 +22,8 @@ Movement:
 - `[{` previous open brace
 - `[m` move method up
 - `]m` move method down
+- `<m-a-[>` code block start
+- `<m-a-]>` code block end
 - `[c` prev change
 - `]c` next change
 - `<s-j>` fast scroll down
