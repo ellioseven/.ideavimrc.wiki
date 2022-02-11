@@ -67,9 +67,6 @@ Selection / Text Objects:
 
 - `va{char}` select text object, inc. outside
 - `vi{char}` select inside text object
-- tip: repeat text object/movement commands to expand/contract selection
-  - eg: `va{ a{`
-  - eg: `va{ b e`
 
 Window Management:
 
@@ -165,3 +162,8 @@ WebStorm / Git:
 ## Tips
 
 - Always bind to n/vim native/ecosystem when possible
+- Expand/contract text object selection text object/movement commands to 
+  - eg: `va{ a{`
+  - eg: `va{ b e`
+- Use text objects as `{motion}` syntax
+  - eg: `c{motion}` -> `ci"` delete inside quote marks
