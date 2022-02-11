@@ -46,8 +46,10 @@ Editing:
 - `db` delete word back
 - `D` delete from cursor to EOL
 - `x` delete character
-- `<a-s-up>` move statement/selection up
-- `<a-s-down>` move statement/selection down
+- `di{char}` change inside
+- `ci{char}` change inside
+- `<a-s-up>` move line/selection up
+- `<a-s-down>` move line/selection down
 - `<leader>o` insert line top and bottom
 
 Selection:
