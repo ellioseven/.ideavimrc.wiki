@@ -62,6 +62,7 @@ Selection / Text Objects:
 - `va{char}` select text object, inc. outside
 - `vi{char}` select inside text object
 - tip: You can repeat text object / visual mode commands to expand/contract selection
+  - eg: `va{ a{`
 
 Window Management:
 
