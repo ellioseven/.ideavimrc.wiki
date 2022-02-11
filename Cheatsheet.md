@@ -20,6 +20,8 @@ Movement:
 - `[{` previous open brace
 - `[m` move method up
 - `]m` move method down
+- `[c` prev change
+- `]c` next change
 - `<s-j>` fast scroll down
 - `<s-k>` fast down up
 - `w` start of next word (use <s> for WORD mode)
