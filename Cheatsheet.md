@@ -55,7 +55,7 @@ Selection:
 - `<a-up>` increase selection
 - `<a-down>` decrease selection
 - `viw` visually select a word
-- `o` go to other end of selected word
+- `o` go to other end of selection
 
 Selection / Text Objects:
 
