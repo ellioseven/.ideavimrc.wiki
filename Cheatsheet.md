@@ -16,6 +16,8 @@ General:
 Movement:
 
 - [movement](https://github.com/ibhagwan/vim-cheatsheet#movement)
+- `^` line start
+- `$` line end
 - `]}` next close brace
 - `[{` previous open brace
 - `[m` move method up
